@@ -1,0 +1,88 @@
+main {
+  display: flex;
+  padding: 5rem;
+  padding-top: 6rem;
+  gap: 2rem;
+}
+
+img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.heroContainer {
+  max-width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.heroContainer h1 {
+  font-size: 5rem;
+}
+
+.heroContainer p {
+  color: hsl(0, 0%, 41%);
+  font-size: 1.2rem;
+  font-weight: 500;
+  max-width: 80%;
+}
+
+.heroContainer button {
+  color: white;
+  background-color: black;
+  font-size: 1.2rem;
+  padding: 0.9rem 1.3rem;
+  border-radius: 1rem;
+  cursor: pointer;
+}
+
+.heroContainer button:hover {
+  color: black;
+  background-color: white;
+}
+
+.imageContainer {
+  max-width: 50%;
+}
+
+.textContainer {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 3rem;
+}
+
+.partners {
+  display: flex;
+  align-items: center;
+  max-width: 70%;
+  gap: 1.5rem;
+}
+
+.partners img {
+  width: 100%;
+}
+
+@media (max-width: 990px) {
+  main {
+    flex-direction: column;
+  }
+  .imageContainer {
+    order: 1;
+  }
+
+  .heroContainer {
+    order: 2;
+  }
+
+  .textContainer {
+    justify-content: center;
+  }
+
+  .heroContainer p {
+    width: 100%;
+  }
+}

@@ -1,0 +1,95 @@
+header {
+  color: hsl(0, 0%, 41%);
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem;
+}
+
+.logo {
+  display: flex;
+}
+
+.topNav {
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+}
+
+ul li {
+  list-style: none;
+  cursor: pointer;
+}
+
+li {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+ul {
+  display: flex;
+  gap: 2rem;
+}
+
+.navButtons {
+  display: flex;
+  gap: 2rem;
+}
+
+.navButtons button {
+  color: hsl(0, 0%, 41%);
+  font-weight: 600;
+  background: none;
+  cursor: pointer;
+}
+
+.loginButton {
+  border: none;
+}
+.registerButton {
+  padding: 0.6rem 0.9rem;
+  border: 2px solid hsl(0, 0%, 41%);
+  border-radius: 0.5rem;
+}
+
+.dropdown {
+  background-color: white;
+  position: absolute;
+  right: 0.1rem;
+  top: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.5rem;
+  margin-top: 1rem;
+}
+
+.burgerButton {
+  display: none;
+}
+
+.arrow {
+  width: 10px;
+  height: 6px;
+}
+
+@media (max-width: 990px) {
+  nav {
+    display: none;
+  }
+
+  .loginButton,
+  .registerButton {
+    display: none;
+  }
+
+  .burgerButton {
+    display: flex;
+    align-items: center;
+    background: none;
+    border: none;
+  }
+}
